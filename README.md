@@ -1,41 +1,38 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F172A,50:1E293B,100:0F172A&text=DealFlow360%20-%20Venture%20Architecture%20%26%20System%20Specs&fontColor=FFFFFF&fontSize=36&fontAlignY=40&desc=System%20Architecture%20%20Database%20Schemas%20%20Venture%20Workflow%20Blueprints&descColor=94A3B8&descFontSize=15&descAlignY=62" width="100%" alt="DealFlow360 - Venture Architecture & System Specs" />
+<img src="./assets/hero.svg" width="100%" alt="Project Overview"/>
 
-<br />
+<a href="https://github.com/chilkotikartik/dealflow360-specs"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2600&pause=800&color=00FF9C&center=true&vCenter=true&width=780&height=42&lines=Project%20Overview%20%E2%80%94%20Open%20Source%20%C2%B7%20Full-Stack%20%C2%B7%20GitHub%3BComprehensive%20architectural%20specifications%2C%20entity-relationship%20diagrams%2C%20API%20definitions%2C%20a...%3BClean%20Architecture%20%C2%B7%20Automated%20Setup%20%C2%B7%20Production%20Ready" alt="Project Overview animated summary"/></a>
 
-[![GitHub stars](https://img.shields.io/github/stars/chilkotiKartik/=for-the-badge&logo=github&color=1E293B)](https://github.com/chilkotiKartik/dealflow360-specs/stargazers)
-[![License](https://img.shields.io/badge/License-MIT-0284c7?style=for-the-badge)](LICENSE)
-[![Maintained](https://img.shields.io/badge/Maintained%3F-yes-10b981?style=for-the-badge)](https://github.com/chilkotiKartik/dealflow360-specs)
-[![Author](https://img.shields.io/badge/Author-Kartik%20Chilkoti-6366f1?style=for-the-badge)](https://github.com/chilkotiKartik)
+<img src="https://img.shields.io/badge/Open%20Source-0A0E14?style=flat-square&labelColor=0A0E14&color=00FF9C" alt="Open Source"/> <img src="https://img.shields.io/badge/Full-Stack-0A0E14?style=flat-square&labelColor=0A0E14&color=00FF9C" alt="Full-Stack"/> <img src="https://img.shields.io/badge/GitHub-0A0E14?style=flat-square&labelColor=0A0E14&color=00FF9C" alt="GitHub"/>
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 📌 Project Overview
+## Project Overview
 
 Comprehensive architectural specifications, entity-relationship diagrams, API definitions, and product roadmap for the DealFlow360 private equity and venture capital deal pipeline platform.
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 🚀 Key Features
+## Key Features
 
 - **Entity Modeling:** Schemas for funds, rounds, cap tables, deal stages, and founder due diligence.
 - **Security & RBAC:** Multi-tenant fund security and compliance guidelines.
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 🛠️ Architecture & Tech Stack
+## Architecture & Tech Stack
 
 | Layer | Technologies |
 | :--- | :--- |
 | **Documentation** | Architecture Blueprints, Markdown, Mermaid Diagrams |
 | **Target Stack** | Next.js, PostgreSQL, Node.js, AWS Cloud |
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 📂 Repository Structure
+## Repository Structure
 
 `	ext
 dealflow360-specs/
@@ -44,9 +41,9 @@ dealflow360-specs/
 ??? 03-build-plan-and-demo.md        # Sprint milestones & prototype roadmap
 `
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## ⚙️ Environment Configuration
+## Environment Configuration
 
 Create a .env.local or .env file in the root directory:
 
@@ -54,9 +51,9 @@ Create a .env.local or .env file in the root directory:
 # System architecture specification repository
 `
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 🚦 Getting Started
+## Getting Started
 
 ### 1. Clone the Repository
 `ash
@@ -76,16 +73,24 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000) in your browser to view the application.
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## 👤 Author
+## Author
 
 **Kartik Chilkoti**
 - **GitHub:** [@chilkotiKartik](https://github.com/chilkotiKartik)
 - **Email:** [chilkotikartik@gmail.com](mailto:chilkotikartik@gmail.com)
 
----
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
 <div align="center">
 <sub>Engineered with precision by <strong>Kartik Chilkoti</strong> &bull; All rights reserved.</sub>
+</div>
+
+<div align="center">
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0E14,50:00B4FF,100:00FF9C&height=115&section=footer&text=PROJECT%20OVERVIEW%20%C2%B7%20KARTIK%20CHILKOTI&fontSize=16&fontColor=E2E8F0&fontAlignY=70&animation=fadeIn" width="100%" alt="Footer"/>
+
 </div>
